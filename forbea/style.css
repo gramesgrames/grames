@@ -3,7 +3,7 @@ body {
 }
 
 body {
-  background-image: url("stuff/background.jpg");
+  background-image: url("./stuff/background.jpg");
   background-repeat: no-repeat;
   background-attachment: fixed;
 }
